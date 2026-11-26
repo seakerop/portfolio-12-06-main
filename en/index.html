@@ -5,13 +5,13 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#08090f" />
-  <title>Emilio Navarro · Developer and Psychology graduate</title>
+  <title>Emilio Navarro · Data, technology and people</title>
   <meta name="description"
-    content="Portfolio of Emilio Navarro, application developer and Psychology graduate. Personal finance and habit-tracking apps, and data analysis." />
+    content="Portfolio of Emilio Navarro: data analysis and applications for making decisions, grounded in psychology and software development." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://seakerop.github.io/portfolio-12-06-main/en/" />
-  <meta property="og:title" content="Emilio Navarro · Developer and Psychology graduate" />
-  <meta property="og:description" content="Personal finance and habit-tracking apps, and data analysis." />
+  <meta property="og:title" content="Emilio Navarro · Data, technology and people" />
+  <meta property="og:description" content="Data analysis and applications for making decisions, grounded in psychology and software development." />
   <meta property="og:image" content="https://seakerop.github.io/portfolio-12-06-main/og.png" />
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="icon"
@@ -42,11 +42,11 @@
     <!-- ═══ hero ═══ -->
     <section class="hero">
       <div class="hero-text">
-        <p class="eyebrow reveal">Developer · Psychology graduate</p>
+        <p class="eyebrow reveal">Data, technology and people</p>
         <h1 class="reveal">Emilio Navarro<span class="dot">.</span></h1>
         <p class="hero-sub reveal">
-          I build personal finance and habit-tracking applications and work on data analysis. Higher vocational
-          diploma in Cross-Platform Application Development and a degree in Psychology.
+          I use data to make decisions, grounded in psychology and software development. Degree in Psychology and
+          higher vocational diploma in Cross-Platform Application Development.
         </p>
         <div class="hero-cta reveal">
           <a class="btn btn-solid" href="#projects">View projects</a>
@@ -54,8 +54,8 @@
           <a class="btn btn-ghost" href="https://github.com/seakerop" target="_blank" rel="noreferrer">GitHub ↗</a>
         </div>
         <ul class="proof reveal" aria-label="In numbers">
-          <li><b>6</b><span>published projects</span></li>
-          <li><b>6</b><span>with a live demo</span></li>
+          <li><b>145</b><span>years of data analysed</span></li>
+          <li><b>26</b><span>indicators tested</span></li>
           <li><b>C2</b><span>English</span></li>
         </ul>
       </div>
@@ -75,37 +75,38 @@
         <p>Applications and data analysis, designed and built end to end. The app interfaces are in Spanish.</p>
       </div>
 
-      <!-- featured: Vigía -->
+      <!-- featured: Bóveda -->
       <article class="feature reveal">
         <div class="feature-text">
           <div class="card-top">
-            <h3>Vigía</h3>
-            <span class="badge badge-new">New</span>
+            <h3>Bóveda</h3>
+            <span class="tag mono">Personal finance</span>
           </div>
-          <p class="lede">Market alerts with historical context.</p>
+          <p class="lede">Knowing what you are really worth when you have a mortgage and several investments.</p>
           <p>
-            Lets you set alerts on a watchlist, for example when Bitcoin's RSI drops below 30. Before each rule is
-            saved, it is tested against the asset's history: how many times it would have fired and how the price
-            moved over the following 5, 10 and 30 days compared with the average. That summary is shown with every
-            alert.
+            Banks and brokers show each account separately. Bóveda brings property, stocks, funds, accounts and loans
+            together into a single net worth and runs the calculations needed to decide: how much you have really
+            earned, what goes on the tax return and whether paying off the mortgage early makes sense.
           </p>
           <ul class="checks">
-            <li>Backtest over the full history using the same logic as the live alerts</li>
-            <li>Binomial test on independent cases and a separate analysis of the last three years</li>
-            <li>For Bitcoin, the current phase of the halving cycle with data from previous cycles</li>
+            <li>Net worth after deducting the mortgage month by month, with Euribor rate reviews</li>
+            <li>Real annual return (IRR) against the money contributed</li>
+            <li>Capital gains for the Spanish tax return using FIFO, with the two-month rule and dividends</li>
+            <li>Early-repayment simulator: lower payment or shorter term, and interest saved</li>
           </ul>
+          <p>Data is encrypted on the device, with fingerprint unlock.</p>
           <div class="stack">
-            <span>React</span><span>Vite</span><span>Statistics</span><span>Binance and Yahoo</span><span>Vitest</span><span>PWA</span>
+            <span>React</span><span>IndexedDB</span><span>Web Crypto</span><span>Yahoo Finance</span><span>ECB Euribor data</span>
           </div>
           <div class="card-links">
-            <a class="link-solid" href="https://vigia-fawn.vercel.app" target="_blank" rel="noreferrer">Live demo ↗</a>
-            <button type="button" class="shots-link" data-shots="vigia">Screenshots →</button>
-            <a href="https://github.com/seakerop/vigia" target="_blank" rel="noreferrer">Code →</a>
+            <a class="link-solid" href="https://boveda-ivory.vercel.app" target="_blank" rel="noreferrer">Live demo ↗</a>
+            <button type="button" class="shots-link" data-shots="boveda">Screenshots →</button>
+            <a href="https://github.com/seakerop/boveda" target="_blank" rel="noreferrer">Code →</a>
           </div>
         </div>
         <div class="feature-visual" aria-hidden="true">
-          <figure class="phone"><img src="../img/vigia/3-probador.webp" alt="" loading="lazy" /></figure>
-          <figure class="phone phone-offset"><img src="../img/vigia/2-ficha.webp" alt="" loading="lazy" /></figure>
+          <figure class="phone"><img src="../img/boveda/1-patrimonio.webp" alt="" loading="lazy" /></figure>
+          <figure class="phone phone-offset"><img src="../img/boveda/3-hipoteca.webp" alt="" loading="lazy" /></figure>
         </div>
       </article>
 
@@ -116,18 +117,18 @@
             <h3>Thermometer</h3>
             <span class="tag mono">Data analysis</span>
           </div>
-          <p class="lede">Do investment indicators anticipate future returns?</p>
+          <p class="lede">Of 269 correlations between indicators and S&amp;P 500 returns, only 3 hold up to the tests.</p>
           <p>
-            A study of 26 technical, sentiment, valuation and macroeconomic indicators against almost a century of
-            S&amp;P 500 data, and of 28 against the history of Bitcoin, at horizons from one day to ten years. Each
-            data point is used only from its publication date, and the zones of each indicator are computed without
-            later information.
+            41 looked significant, but about 13 would be expected by chance alone. After correcting for multiple
+            comparisons, 7 remain, and only 3 also pass the independent-periods test. The study covers 26 indicators
+            with data since 1928, and since 1881 for valuation, at horizons from one day to ten years.
           </p>
           <ul class="checks">
-            <li>Block bootstrap and Benjamini-Hochberg correction for multiple comparisons</li>
-            <li>Validation on independent periods and control for the time trend</li>
-            <li>Interactive reports in English and Spanish generated from the results</li>
+            <li>No technical indicator (RSI, MACD, Bollinger Bands) predicts future returns</li>
+            <li>What does matter is long-term valuation: all three that hold up are the equity premium over bonds (ECY)</li>
+            <li>Reports in English and Spanish, plus a separate one for Bitcoin</li>
           </ul>
+          <p>Method: Spearman correlation, block bootstrap, Benjamini-Hochberg correction and a test on independent periods; each data point is used only from its publication date.</p>
           <div class="stack">
             <span>Node.js</span><span>Statistics</span><span>FRED</span><span>Yahoo Finance</span><span>CoinMetrics</span><span>Shiller data</span>
           </div>
@@ -145,91 +146,109 @@
         </div>
       </article>
 
+      <!-- featured: Vigía -->
+      <article class="feature reveal">
+        <div class="feature-text">
+          <div class="card-top">
+            <h3>Vigía</h3>
+            <span class="tag mono">Thermometer in practice</span>
+          </div>
+          <p class="lede">Before trusting an alert, check what happened the other times it fired.</p>
+          <p>
+            Lets you set alerts on a watchlist, for example when the S&amp;P 500's daily RSI drops below 30. Before
+            each rule is saved, it is tested against the asset's history: how many times it would have fired and how
+            the price moved over the following 5, 10 and 30 days compared with normal. That summary is shown with
+            every alert.
+          </p>
+          <ul class="checks">
+            <li>Backtest over the full history using the same logic as the live alerts</li>
+            <li>Binomial test on independent cases and a separate analysis of the last three years</li>
+            <li>Installs on the phone and sends notifications while it is open</li>
+          </ul>
+          <div class="stack">
+            <span>React</span><span>Vite</span><span>Statistics</span><span>Binance and Yahoo</span><span>Vitest</span><span>PWA</span>
+          </div>
+          <div class="card-links">
+            <a class="link-solid" href="https://vigia-fawn.vercel.app" target="_blank" rel="noreferrer">Live demo ↗</a>
+            <button type="button" class="shots-link" data-shots="vigia">Screenshots →</button>
+            <a href="https://github.com/seakerop/vigia" target="_blank" rel="noreferrer">Code →</a>
+          </div>
+        </div>
+        <div class="feature-visual" aria-hidden="true">
+          <figure class="phone"><img src="../img/vigia/3-probador.webp" alt="" loading="lazy" /></figure>
+          <figure class="phone phone-offset"><img src="../img/vigia/2-ficha.webp" alt="" loading="lazy" /></figure>
+        </div>
+      </article>
+
+      <!-- final thesis -->
+      <article class="card card-wide reveal">
+        <div class="card-body">
+          <div class="card-top"><h3>Financial literacy and well-being</h3><span class="tag mono">Thesis · Psychology</span></div>
+          <p>Final thesis for the degree in Psychology (UNIR, 2026), published in the university repository.</p>
+          <dl class="study">
+            <div><dt>Question</dt><dd>Is financial literacy related to subjective well-being, and how do culture, inequality and the way we make decisions influence that relationship?</dd></div>
+            <div><dt>Sources</dt><dd>Theoretical essay with no sample of its own. A review of 99 references found in Google Scholar and Web of Science.</dd></div>
+            <div><dt>Method</dt><dd>Literature review with searches in Spanish and English, combining keywords with Boolean operators.</dd></div>
+            <div><dt>Result</dt><dd>Financial literacy correlates positively and consistently with well-being, but the relationship depends on inequality, culture and belief in meritocracy, and knowing is not enough: according to the literature reviewed, financial education improves knowledge roughly twice as much as behaviour (0.15 to 0.20 standard deviations against 0.06 to 0.10; Kaiser and Lusardi, 2024). This leads to a three-level intervention proposal: educational, clinical and community.</dd></div>
+          </dl>
+          <div class="card-links">
+            <a href="https://reunir.unir.net/handle/123456789/23557" target="_blank" rel="noreferrer">Read on Re-UNIR ↗</a>
+          </div>
+        </div>
+      </article>
+
       <div class="cards">
-        <article class="card reveal">
-          <div class="card-shot shot-vault">
-            <figure class="phone"><img src="../img/boveda/2-activo.webp" alt="Detail screen of an S&amp;P 500 fund in Bóveda with its candlestick chart" loading="lazy" /></figure>
-          </div>
-          <div class="card-body">
-            <div class="card-top"><h3>Bóveda</h3><span class="tag mono">Finance</span></div>
-            <p>
-              Personal wealth tracker (crypto, stocks and property) that calculates net worth after deducting the
-              mortgage month by month, the real annual return and the capital gains for the tax return using FIFO.
-              It includes an early-repayment simulator. Data is encrypted on the device, with
-              biometric unlock and an alternative password that shows a decoy portfolio.
-            </p>
-            <div class="stack"><span>React</span><span>Web Crypto</span><span>WebAuthn</span><span>IndexedDB</span></div>
-            <div class="card-links">
-              <a href="https://boveda-ivory.vercel.app" target="_blank" rel="noreferrer">Demo ↗</a>
-              <button type="button" class="shots-link" data-shots="boveda">Screenshots →</button>
-              <a href="https://github.com/seakerop/boveda" target="_blank" rel="noreferrer">Code →</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="card reveal">
-          <div class="card-shot shot-gym">
-            <figure class="phone"><img src="../img/fzth/1-home.webp" alt="FromZeroToHero home screen" loading="lazy" /></figure>
-          </div>
-          <div class="card-body">
-            <div class="card-top"><h3>FromZeroToHero</h3><span class="tag mono">Habits</span></div>
-            <p>
-              Workout tracking with game mechanics: each session earns experience and progress is shown as a tree
-              that grows with active days. It shows the loads from the previous session, detects personal records and
-              produces a weekly summary to share. Body weight does not score.
-            </p>
-            <div class="stack"><span>React</span><span>IndexedDB</span><span>SVG</span><span>PWA</span></div>
-            <div class="card-links">
-              <a href="https://seakerop.github.io/fromzerotohero/" target="_blank" rel="noreferrer">Demo ↗</a>
-              <button type="button" class="shots-link" data-shots="fzth">Screenshots →</button>
-              <a href="https://github.com/seakerop/fromzerotohero" target="_blank" rel="noreferrer">Code →</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="card reveal">
-          <div class="card-shot shot-life">
-            <figure class="phone"><img src="../img/lifecraft/1-jornada.webp" alt="LifeCraft daily view" loading="lazy" /></figure>
-          </div>
-          <div class="card-body">
-            <div class="card-top"><h3>LifeCraft</h3><span class="tag mono">Habits</span></div>
-            <p>
-              Habit tracking styled as a medieval chronicle. Each day you commit to up to three habits and close it
-              with a summary; virtues are calculated from the last seven days, vices leave a temporary effect that
-              specific habits reduce, and a weekly goal unlocks pieces of your coat of arms. Includes cards on what the
-              scientific evidence says about each habit.
-            </p>
-            <div class="stack"><span>React</span><span>Vite</span><span>IndexedDB</span><span>PWA</span></div>
-            <div class="card-links">
-              <a href="https://lifecraft-lovat.vercel.app" target="_blank" rel="noreferrer">Demo ↗</a>
-              <button type="button" class="shots-link" data-shots="lifecraft">Screenshots →</button>
-              <a href="https://github.com/seakerop/lifecraft" target="_blank" rel="noreferrer">Code →</a>
-            </div>
-          </div>
-        </article>
-
         <article class="card reveal">
           <div class="card-shot shot-cine">
             <figure class="phone"><img src="../img/cinematch/2-descubrir.webp" alt="A film card in CineMatch" loading="lazy" /></figure>
           </div>
           <div class="card-body">
-            <div class="card-top"><h3>CineMatch</h3><span class="tag mono">Leisure</span></div>
+            <div class="card-top"><h3>CineMatch</h3><span class="tag mono">Recommendation</span></div>
             <p>
-              An app for deciding what to watch as a couple or a group: everyone rates the same titles and the app
-              shows the matches. It includes a shared list that keeps filling up and stores what is left to watch,
-              real-time sessions across several phones and a single-phone mode taking turns. The catalogue comes from
-              TMDB and each title is scored with its IMDb rating, weighted by number of votes, and with the awards
-              recorded in Wikidata. You can ask for a balanced selection, award winners only, lesser-known gems or new
-              releases. The deck learns from votes and from the score given to what you have watched, combines
-              everyone's tastes with equal weight and, when nothing matches, shows what only one person liked. The list
-              sends a phone notification when there is a match. There is also a mode for choosing dinner, with the same
-              game over types of food and a link to order on Uber Eats.
+              For deciding what to watch as a group. It scores each title with its vote-weighted IMDb rating and its
+              awards, and learns from each person's votes and ratings, giving everyone equal weight.
             </p>
-            <div class="stack"><span>React</span><span>Firebase</span><span>TMDB API</span><span>IMDb</span><span>Wikidata</span><span>Web Push</span><span>Vercel</span></div>
+            <div class="stack"><span>React</span><span>Firebase</span><span>TMDB API</span><span>IMDb</span><span>Wikidata</span></div>
             <div class="card-links">
               <a href="https://cinematch-wine-xi.vercel.app" target="_blank" rel="noreferrer">Demo ↗</a>
               <button type="button" class="shots-link" data-shots="cinematch">Screenshots →</button>
             </div>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-shot shot-duo">
+            <figure class="phone"><img src="../img/lifecraft/1-jornada.webp" alt="LifeCraft daily view" loading="lazy" /></figure>
+            <figure class="phone"><img src="../img/fzth/1-home.webp" alt="FromZeroToHero home screen" loading="lazy" /></figure>
+          </div>
+          <div class="card-body">
+            <div class="card-top"><h3>Other projects</h3><span class="tag mono">Psychology of motivation</span></div>
+            <ul class="others">
+              <li>
+                <h4>LifeCraft</h4>
+                <p>
+                  Habits as commitments: each day you pick up to three, there is a weekly goal, and vices leave a
+                  temporary effect rather than a permanent penalty. Each habit has a card with the scientific evidence.
+                </p>
+                <div class="card-links">
+                  <a href="https://lifecraft-lovat.vercel.app" target="_blank" rel="noreferrer">Demo ↗</a>
+                  <button type="button" class="shots-link" data-shots="lifecraft">Screenshots →</button>
+                  <a href="https://github.com/seakerop/lifecraft" target="_blank" rel="noreferrer">Code →</a>
+                </div>
+              </li>
+              <li>
+                <h4>FromZeroToHero</h4>
+                <p>
+                  Workout tracking with game mechanics that reward consistency: experience comes from what you do, never
+                  from body weight, and progress never goes backwards.
+                </p>
+                <div class="card-links">
+                  <a href="https://seakerop.github.io/fromzerotohero/" target="_blank" rel="noreferrer">Demo ↗</a>
+                  <button type="button" class="shots-link" data-shots="fzth">Screenshots →</button>
+                  <a href="https://github.com/seakerop/fromzerotohero" target="_blank" rel="noreferrer">Code →</a>
+                </div>
+              </li>
+            </ul>
           </div>
         </article>
       </div>
