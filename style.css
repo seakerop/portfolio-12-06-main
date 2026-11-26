@@ -364,8 +364,9 @@ footer { text-align: center; color: var(--faint); font-size: 13px; padding: 20px
 }
 @media (max-width: 760px) {
   .cards, .pillars { grid-template-columns: 1fr; }
-  .proof { grid-template-columns: repeat(2, auto); row-gap: 18px; }
-  .proof li:nth-child(2) { border-right: 0; margin-right: 0; padding-right: 0; }
+  .proof { grid-template-columns: 1fr; row-gap: 10px; }
+  .proof li { display: flex; align-items: baseline; gap: 12px; border-right: 0; margin-right: 0; padding-right: 0; }
+  .proof b { font-size: 21px; min-width: 112px; }
   .nav nav { gap: 16px; }
   .sec-head { grid-template-columns: 1fr; }
   .sec-head p { grid-column: 1; }
