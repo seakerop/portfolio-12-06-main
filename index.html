@@ -179,6 +179,40 @@
         </div>
       </article>
 
+      <!-- destacado: Ultreia -->
+      <article class="feature feature-camino reveal">
+        <div class="feature-text">
+          <div class="card-top">
+            <h3>Ultreia</h3>
+            <span class="tag mono">Camino de Santiago</span>
+          </div>
+          <p class="lede">Los pasos de cada día, convertidos en kilómetros del Camino de Santiago.</p>
+          <p>
+            Un peregrino avanza al ritmo de los pasos reales por los 764 km y las 32 etapas del Camino Francés, de
+            Saint-Jean-Pied-de-Port a Santiago. El paisaje cambia con la zona, la hora, el tiempo y la estación, y cada
+            pueblo al que llegas abre una página de un cuaderno con un hecho real del lugar.
+          </p>
+          <ul class="checks">
+            <li>Paisaje de siluetas en capas dibujado en canvas: montañas, pueblos, catedrales, nubes y estrellas son código, y la única imagen es el peregrino</li>
+            <li>Motor de terreno que asienta cada edificio en su ladera, con comprobaciones automáticas para que nada flote</li>
+            <li>Cuaderno de 74 páginas con datos comprobados, mapa de las 32 etapas y credencial con 37 sellos</li>
+            <li>Web instalable que funciona sin conexión y app nativa de iOS que lee los pasos de Salud</li>
+          </ul>
+          <p>Dirección de arte y diseño propios; el código se escribió con Claude Code como asistente.</p>
+          <div class="stack">
+            <span>JavaScript</span><span>Canvas 2D</span><span>PWA</span><span>SwiftUI</span><span>HealthKit</span>
+          </div>
+          <div class="card-links">
+            <a class="link-solid" href="https://ultreia-camino.vercel.app/?km=764" target="_blank" rel="noreferrer">Ver demo ↗</a>
+            <button type="button" class="shots-link" data-shots="ultreia">Capturas →</button>
+          </div>
+        </div>
+        <div class="feature-visual" aria-hidden="true">
+          <figure class="phone"><img src="img/ultreia/1-caminar.webp" alt="" loading="lazy" /></figure>
+          <figure class="phone phone-offset"><img src="img/ultreia/2-mapa.webp" alt="" loading="lazy" /></figure>
+        </div>
+      </article>
+
       <!-- TFG -->
       <article class="card card-wide reveal">
         <div class="card-body">
@@ -444,6 +478,19 @@
           { src: 'img/cinematch/7-pedir.webp', cap: 'Al coincidir, la ficha abre Uber Eats con la búsqueda hecha, o Glovo y Just Eat. Cada foto cita su autor y licencia.' },
         ],
       },
+      ultreia: {
+        title: 'Ultreia',
+        shots: [
+          { src: 'img/ultreia/1-caminar.webp', cap: 'Los pasos del día mueven al peregrino por el paisaje de su etapa. Aquí cruza el Ebro por el Puente de Piedra al entrar en Logroño.' },
+          { src: 'img/ultreia/5-burgos.webp', scene: true, cap: 'Burgos. Las ciudades se reconocen por su silueta, y cada zona tiene su relieve y su vegetación: la Meseta es ocre y Galicia, verde.' },
+          { src: 'img/ultreia/6-noche.webp', scene: true, cap: 'La luz sigue la etapa: al salir de cada pueblo pasan la tarde y la noche, y la luna está en su fase de hoy.' },
+          { src: 'img/ultreia/7-cebreiro.webp', scene: true, cap: 'O Cebreiro y sus pallozas entre la niebla. El tiempo y la estación cambian con el día.' },
+          { src: 'img/ultreia/8-santiago.webp', scene: true, cap: 'Santiago de Compostela, al final de los 764 km, con la fachada del Obradoiro.' },
+          { src: 'img/ultreia/2-mapa.webp', cap: 'Mapa dibujado de las 32 etapas, con los pueblos, los ríos y lo que falta hasta la siguiente parada.' },
+          { src: 'img/ultreia/3-cuaderno.webp', cap: 'Cuaderno: 74 páginas con hechos reales de cada sitio, que se abren al llegar y guardan el día en que se abrieron.' },
+          { src: 'img/ultreia/4-credencial.webp', cap: 'Credencial: 37 sellos que se estampan a lo largo del Camino, cada uno con su forma y su color.' },
+        ],
+      },
     }
     // la nav se vuelve píldora con blur en cuanto haces scroll
     const navBar = document.querySelector('.nav')
@@ -461,7 +508,7 @@
       lastFocus = document.activeElement
       lbTitle.innerHTML = g.title + ' <small>desliza para ver más →</small>'
       lbTrack.innerHTML = g.shots
-        .map((s) => `<figure class="lb-shot"><img src="${s.src}" alt="" loading="lazy" decoding="async" /><p>${s.cap}</p></figure>`)
+        .map((s) => `<figure class="lb-shot${s.scene ? ' lb-scene' : ''}"><img src="${s.src}" alt="" loading="lazy" decoding="async" /><p>${s.cap}</p></figure>`)
         .join('')
       lbTrack.scrollLeft = 0
       lb.hidden = false

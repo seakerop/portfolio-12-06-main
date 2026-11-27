@@ -179,6 +179,40 @@
         </div>
       </article>
 
+      <!-- featured: Ultreia -->
+      <article class="feature feature-camino reveal">
+        <div class="feature-text">
+          <div class="card-top">
+            <h3>Ultreia</h3>
+            <span class="tag mono">Camino de Santiago</span>
+          </div>
+          <p class="lede">Your daily steps, turned into kilometres of the Camino de Santiago.</p>
+          <p>
+            A pilgrim walks at the pace of your real steps along the 764 km and 32 stages of the French Way, from
+            Saint-Jean-Pied-de-Port to Santiago. The landscape changes with the region, the hour, the weather and the
+            season, and every town you reach opens a notebook page with a real fact about the place.
+          </p>
+          <ul class="checks">
+            <li>Layered silhouette landscape drawn on a canvas: mountains, towns, cathedrals, clouds and stars are all code, and the only image is the pilgrim</li>
+            <li>Terrain engine that settles every building on its hillside, with automatic checks so nothing floats</li>
+            <li>A 74-page notebook of checked facts, a map of the 32 stages and a pilgrim's passport with 37 stamps</li>
+            <li>Installable web app that works offline, and a native iOS app that reads steps from Apple Health</li>
+          </ul>
+          <p>Art direction and design are my own; the code was written with Claude Code as an assistant.</p>
+          <div class="stack">
+            <span>JavaScript</span><span>Canvas 2D</span><span>PWA</span><span>SwiftUI</span><span>HealthKit</span>
+          </div>
+          <div class="card-links">
+            <a class="link-solid" href="https://ultreia-camino.vercel.app/?km=764" target="_blank" rel="noreferrer">Live demo ↗</a>
+            <button type="button" class="shots-link" data-shots="ultreia">Screenshots →</button>
+          </div>
+        </div>
+        <div class="feature-visual" aria-hidden="true">
+          <figure class="phone"><img src="../img/ultreia/1-caminar.webp" alt="" loading="lazy" /></figure>
+          <figure class="phone phone-offset"><img src="../img/ultreia/2-mapa.webp" alt="" loading="lazy" /></figure>
+        </div>
+      </article>
+
       <!-- final thesis -->
       <article class="card card-wide reveal">
         <div class="card-body">
@@ -443,6 +477,19 @@
           { src: '../img/cinematch/7-pedir.webp', cap: 'When you match, the page opens Uber Eats with the search ready, or Glovo and Just Eat. Each photo credits its author and licence.' },
         ],
       },
+      ultreia: {
+        title: 'Ultreia',
+        shots: [
+          { src: '../img/ultreia/1-caminar.webp', cap: 'Your steps for the day move the pilgrim through the landscape of the stage. Here, crossing the Ebro on the stone bridge into Logroño.' },
+          { src: '../img/ultreia/5-burgos.webp', scene: true, cap: 'Burgos. Cities are recognisable by their skyline, and each region has its own terrain and plants: the Meseta is ochre, Galicia is green.' },
+          { src: '../img/ultreia/6-noche.webp', scene: true, cap: 'The light follows the stage: leaving each town, afternoon and night go by, with the moon in its phase for today.' },
+          { src: '../img/ultreia/7-cebreiro.webp', scene: true, cap: 'O Cebreiro and its thatched pallozas in the fog. The weather and the season change with the day.' },
+          { src: '../img/ultreia/8-santiago.webp', scene: true, cap: 'Santiago de Compostela at the end of the 764 km, with the Obradoiro façade.' },
+          { src: '../img/ultreia/2-mapa.webp', cap: 'A hand-drawn map of the 32 stages, with the towns, the rivers and the distance to the next stop.' },
+          { src: '../img/ultreia/3-cuaderno.webp', cap: 'Notebook: 74 pages of real facts about each place, unlocked on arrival and dated when they were opened.' },
+          { src: '../img/ultreia/4-credencial.webp', cap: "Pilgrim's passport: 37 stamps collected along the Camino, each with its own shape and colour." },
+        ],
+      },
     }
     const navBar = document.querySelector('.nav')
     const onScroll = () => navBar.classList.toggle('scrolled', window.scrollY > 8)
@@ -459,7 +506,7 @@
       lastFocus = document.activeElement
       lbTitle.innerHTML = g.title + ' <small>swipe for more →</small>'
       lbTrack.innerHTML = g.shots
-        .map((s) => `<figure class="lb-shot"><img src="${s.src}" alt="" loading="lazy" decoding="async" /><p>${s.cap}</p></figure>`)
+        .map((s) => `<figure class="lb-shot${s.scene ? ' lb-scene' : ''}"><img src="${s.src}" alt="" loading="lazy" decoding="async" /><p>${s.cap}</p></figure>`)
         .join('')
       lbTrack.scrollLeft = 0
       lb.hidden = false
